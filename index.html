@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StockPulse Lite</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <h1>✅ StockPulse Lite</h1>
+    <p id="status">Loading…</p>
+    <button id="refreshBtn">Refresh Now</button>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Portfolio Snapshot</h2>
+      <table id="stocks">
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Ticker</th>
+            <th>Current</th>
+            <th>Target</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Rezolve AI</td><td>RZLV</td><td>—</td><td>—</td></tr>
+          <tr><td>Nano Nuclear</td><td>NNE</td><td>—</td><td>—</td></tr>
+          <tr><td>Arqit Quantum</td><td>ARQQ</td><td>—</td><td>—</td></tr>
+          <tr><td>Tango</td><td>TYGO</td><td>—</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <small>Last Updated: <span id="lastUpdated">—</span> (auto every 30 min)</small>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
